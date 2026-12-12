@@ -503,8 +503,15 @@ axes. They were replaced by these three and then deleted.
 | `stage2_pdp_clear.png` | `make_stage2_plots_clear.py` |
 | `stage2_ale_clear.png` | same, shapes visible |
 | `stage2_ale_shared_scale.png` | same, honest relative sizes |
+| `stage2_pdp_curves.csv` | `make_pdp_evidence.py`, the numbers behind the PDP panels |
+| `stage2_pdp_summary.csv` | same, per-feature swing and direction |
+| `stage2_pdp_provenance.json` | same, commit, versions, seed, split sizes |
 
-Regenerate with `python make_stage2_plots_clear.py`.
+Regenerate with `python make_stage2_plots_clear.py` and `python make_pdp_evidence.py`.
+
+See `PDP_Report.md` for the PDP close-out, including a swing-inside-the-IQR check
+that reconciles PDP against ALE, and a data-join limitation that conditions every
+number in this file.
 
 ### What was wrong before
 
